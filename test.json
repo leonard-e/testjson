@@ -1,9 +1,58 @@
 [
-  {
-    "name": "Arnott's Shapes Fully Loaded Crackers Garlic Bread ",
-    "radioId": "4Z1-2CYR6",
-    "modularId": "01-08",
-    "id": "3410960",
-    "img": "https://picsum.photos/300/250"
-  }
+    {
+        "name": "Fanta Lemon Zero Sugar Mini Cans 6x250mL 6pack",
+        "radioId": "4Z1-308C6",
+        "modularId": "01-01",
+        "id": "9980983",
+        "img": "https://shop.coles.com.au/wcsstore/Coles-CAS/images/9/9/8/9980983_R-zm.jpg"
+    },
+    {
+        "name": "Coles Durum Wheat Pasta Bowties 500gram",
+        "radioId": "4Z1-2D5GJ",
+        "modularId": "01-02",
+        "id": "4514983",
+        "img": "https://shop.coles.com.au/wcsstore/Coles-CAS/images/4/5/1/4514983-th.jpg"
+    },
+    {
+        "name": "Uncle Tobys Cheerios Multigrain Cereal 320gram",
+        "radioId": "4Z1-2D61F",
+        "modularId": "01-03",
+        "id": "1175134",
+        "img": "https://cdn.productimages.coles.com.au/productimages/1/1175134.jpg"
+    },
+    {
+        "name": "Uncle Tobys Snacks Crunch Snack Bars 145gram",
+        "radioId": "4Z1-306ZP",
+        "modularId": "01-04",
+        "id": "9194631",
+        "img": "https://shop.coles.com.au/wcsstore/Coles-CAS/images/9/1/9/9194631-zm.jpg"
+    },
+    {
+        "name": "Herbal Essences Bio Renew Coconut Milk Conditioner 600ml",
+        "radioId": "4Z1-FGA2R",
+        "modularId": "01-05",
+        "id": "3417835",
+        "img": "https://shop.coles.com.au/wcsstore/Coles-CAS/images/3/4/1/3417835-zm.jpg"
+    },
+    {
+        "name": "Ajax Citrus & Pineapple Disinfectant MP Wipes 110pack",
+        "radioId": "4Z1-2D61C",
+        "modularId": "01-06",
+        "id": "7990975",
+        "img": "https://shop.coles.com.au/wcsstore/Coles-CAS/images/7/9/9/7990975-zm.jpg"
+    },
+    {
+        "name": "Coles Facial Tissues White 90pack",
+        "radioId": "4Z1-FG9TW",
+        "modularId": "01-07",
+        "id": "9161530",
+        "img": "https://shop.coles.com.au/wcsstore/Coles-CAS/images/9/1/6/9161530-zm.jpg"
+    },
+    {
+        "name": "Arnotts Crackers Country Cheese 250gram",
+        "radioId": "4Z1-2CJ5W",
+        "modularId": "01-08",
+        "id": "386393",
+        "img": "https://shop.coles.com.au/wcsstore/Coles-CAS/images/3/8/6/386393-zm.jpg"
+    }
 ]
